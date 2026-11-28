@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T21:00:03Z",
+  "generated_at": "2026-11-28T22:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -802,7 +802,7 @@
       },
       "joined": "2026-01-11 09:36:25",
       "is_vip": true,
-      "last_online": "2026-11-28 20:37:07",
+      "last_online": "2026-11-28 21:42:40",
       "latest_networth": 1731636600602,
       "latest_help": 15005,
       "latest_bounty": 7055,
@@ -3778,7 +3778,7 @@
       },
       "joined": "2026-07-21 17:33:40",
       "is_vip": true,
-      "last_online": "2026-11-28 19:54:23",
+      "last_online": "2026-11-28 21:10:35",
       "latest_networth": 8150174954965,
       "latest_help": 5357,
       "latest_bounty": 23248,
@@ -19232,7 +19232,7 @@
         "2026-11-25": 1090280,
         "2026-11-26": 1090280,
         "2026-11-27": 10735,
-        "2026-11-28": 54517
+        "2026-11-28": 56841
       },
       "networth_history": {
         "2026-09-15": 2468617150293,
@@ -19621,13 +19621,13 @@
       },
       "joined": "2026-09-15 11:24:36",
       "is_vip": true,
-      "last_online": "2026-11-28 20:46:56",
+      "last_online": "2026-11-28 21:29:20",
       "latest_networth": 3084893344517,
       "latest_help": 17325,
       "latest_bounty": 13257,
       "latest_prestige": 260875,
       "latest_hero_power": 242010,
-      "latest_event_score": 54517,
+      "latest_event_score": 56841,
       "best_lcog_score": 66855,
       "best_kc_score": 16513931,
       "best_di_score": 1090280,
@@ -24312,7 +24312,7 @@
         "2026-11-25": 1727144,
         "2026-11-26": 1727144,
         "2026-11-27": 9087,
-        "2026-11-28": 25408
+        "2026-11-28": 27106
       },
       "networth_history": {
         "2026-11-04": 969148280810,
@@ -24640,13 +24640,13 @@
       },
       "joined": "2026-11-03 20:25:49",
       "is_vip": true,
-      "last_online": "2026-11-28 20:10:23",
+      "last_online": "2026-11-28 21:47:25",
       "latest_networth": 1157510430417,
       "latest_help": 4968,
       "latest_bounty": 6030,
       "latest_prestige": 302820,
       "latest_hero_power": 367056,
-      "latest_event_score": 25408,
+      "latest_event_score": 27106,
       "best_lcog_score": 65044,
       "best_kc_score": 28175448,
       "best_di_score": 1727144
