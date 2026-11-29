@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:00:02Z",
+  "generated_at": "2026-11-29T13:00:02Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,11 +8,11 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-11-29",
-      "fetched_at": "2026-11-29T12:00:01.059501Z",
+      "fetched_at": "2026-11-29T13:00:00.822084Z",
       "level": 202,
       "population": 20,
       "capacity": 20,
-      "networth": 53567001715929,
+      "networth": 53577001715929,
       "rank": 221,
       "members": [
         {
@@ -60,12 +60,12 @@
           "name": "ĦȄŜŦƗǠ#59387"
         },
         {
-          "id": "63091bf46c9b2312e279d6a0",
-          "name": "JThomas#63233"
-        },
-        {
           "id": "641753a0c64344130387af8d",
           "name": "Murxine#26790"
+        },
+        {
+          "id": "63091bf46c9b2312e279d6a0",
+          "name": "JThomas#63233"
         },
         {
           "id": "5d99cdcf19215311f029a9f0",
