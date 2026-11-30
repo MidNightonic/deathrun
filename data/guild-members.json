@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:00:03Z",
+  "generated_at": "2026-11-30T19:00:02Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,12 +8,12 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T18:00:01.051096Z",
+      "fetched_at": "2026-11-30T19:00:01.005245Z",
       "level": 202,
-      "population": 20,
+      "population": 19,
       "capacity": 20,
-      "networth": 54410041715929,
-      "rank": 217,
+      "networth": 52647401955329,
+      "rank": 234,
       "members": [
         {
           "id": "5f6dfb5e7f7e06659bd69a40",
@@ -54,10 +54,6 @@
         {
           "id": "5d0ffd8b9e3f051073b3229b",
           "name": "DallasEric#78795"
-        },
-        {
-          "id": "5ef4d5ab31e2a912a04187c5",
-          "name": "ᒐᙀКᙓ#5e9d5b7f"
         },
         {
           "id": "61f6ed876baac312e56b6ed2",
