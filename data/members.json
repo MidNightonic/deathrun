@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:00:02Z",
+  "generated_at": "2026-12-02T10:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -3922,7 +3922,7 @@
       },
       "joined": "2026-07-21 17:33:40",
       "is_vip": true,
-      "last_online": "2026-12-01 22:13:02",
+      "last_online": "2026-12-02 09:23:08",
       "latest_networth": 8487742964360,
       "latest_help": 5390,
       "latest_bounty": 23748,
