@@ -4,7 +4,7 @@
 
 - Guild page: https://www.titansdb.com/
 - Guild ID: ``
-- Report updated: 2026-12-04T17:00:18Z
+- Report updated: 2026-12-04T18:00:02Z
 - Valid investment dates: 30 / last 30 days
 - Latest member list date: 2026-12-04
 - Latest investment date: 2026-12-04
