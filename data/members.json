@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T09:00:02Z",
+  "generated_at": "2026-12-04T10:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -2694,7 +2694,7 @@
       },
       "joined": "2022-09-12 20:28:06",
       "is_vip": false,
-      "last_online": "2026-12-04 07:34:00",
+      "last_online": "2026-12-04 09:06:02",
       "latest_networth": 1211003777056,
       "latest_help": 10331,
       "latest_bounty": 1929,
@@ -3994,7 +3994,7 @@
       },
       "joined": "2026-07-21 17:33:40",
       "is_vip": true,
-      "last_online": "2026-12-03 22:36:55",
+      "last_online": "2026-12-04 09:19:58",
       "latest_networth": 8499627154061,
       "latest_help": 5403,
       "latest_bounty": 23810,
