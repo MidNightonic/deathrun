@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:00:02Z",
+  "generated_at": "2026-12-10T19:00:02Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,11 +8,11 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-12-10",
-      "fetched_at": "2026-12-10T18:00:00.557682Z",
+      "fetched_at": "2026-12-10T19:00:00.590577Z",
       "level": 205,
       "population": 20,
       "capacity": 20,
-      "networth": 56113711715929,
+      "networth": 56134311715929,
       "rank": 211,
       "members": [
         {
@@ -88,12 +88,12 @@
           "name": "Aquaman#5e9d7a8b"
         },
         {
-          "id": "5d53cdb7f61cdb1228f6a24f",
-          "name": "TubularPeak#25592"
-        },
-        {
           "id": "675b7171f41bcc7e4e58b636",
           "name": "jodieǃ#68953"
+        },
+        {
+          "id": "5d53cdb7f61cdb1228f6a24f",
+          "name": "TubularPeak#25592"
         }
       ]
     }
