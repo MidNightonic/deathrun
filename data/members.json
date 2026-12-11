@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T04:00:03Z",
+  "generated_at": "2026-12-11T05:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -9899,7 +9899,7 @@
       },
       "joined": "2024-01-12 21:57:25",
       "is_vip": true,
-      "last_online": "2026-12-11 02:09:21",
+      "last_online": "2026-12-11 04:38:17",
       "latest_networth": 2440170916849,
       "latest_help": 10439,
       "latest_bounty": 11875,
@@ -18489,7 +18489,7 @@
         "2026-12-08": 0,
         "2026-12-09": 0,
         "2026-12-10": 1753949,
-        "2026-12-11": 3175217
+        "2026-12-11": 3430893
       },
       "networth_history": {
         "2026-08-27": 312946599892,
@@ -19044,7 +19044,7 @@
       "latest_bounty": 804,
       "latest_prestige": 229275,
       "latest_hero_power": 241203,
-      "latest_event_score": 3175217,
+      "latest_event_score": 3430893,
       "best_lcog_score": 32547,
       "best_kc_score": 21540222,
       "best_di_score": 856443,
@@ -25898,7 +25898,7 @@
       },
       "joined": "2026-10-12 15:49:49",
       "is_vip": true,
-      "last_online": "2026-12-11 02:44:32",
+      "last_online": "2026-12-11 04:31:43",
       "latest_networth": 1510261236253,
       "latest_help": 12571,
       "latest_bounty": 20769,
@@ -28559,7 +28559,7 @@
         "2026-12-08": 0,
         "2026-12-09": 0,
         "2026-12-10": 1285026,
-        "2026-12-11": 1285026
+        "2026-12-11": 2040107
       },
       "networth_history": {
         "2026-12-01": 1187958071180,
@@ -28719,13 +28719,13 @@
       },
       "joined": "2026-12-01 03:47:36",
       "is_vip": true,
-      "last_online": "2026-12-10 12:02:13",
+      "last_online": "2026-12-11 04:21:21",
       "latest_networth": 1202283695611,
       "latest_help": 17245,
       "latest_bounty": 4651,
       "latest_prestige": 220175,
       "latest_hero_power": 642314,
-      "latest_event_score": 1285026,
+      "latest_event_score": 2040107,
       "best_lcog_score": 35915,
       "best_kc_score": 5524445,
       "best_di_score": 1145485
