@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T17:00:03Z",
+  "generated_at": "2026-12-15T18:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -5321,7 +5321,7 @@
         "2026-12-12": 4279111,
         "2026-12-13": 4503628,
         "2026-12-14": 4811253,
-        "2026-12-15": 5315072
+        "2026-12-15": 5423307
       },
       "networth_history": {
         "2026-08-24": 3033925426744,
@@ -5905,13 +5905,13 @@
       },
       "joined": "2024-10-01 14:35:05",
       "is_vip": true,
-      "last_online": "2026-12-15 16:09:30",
+      "last_online": "2026-12-15 17:03:58",
       "latest_networth": 3886156960498,
       "latest_help": 16537,
       "latest_bounty": 30731,
       "latest_prestige": 223430,
       "latest_hero_power": 776700,
-      "latest_event_score": 5315072,
+      "latest_event_score": 5423307,
       "best_lcog_score": 43252,
       "best_kc_score": 27487059,
       "best_di_score": 2213247,
@@ -19061,7 +19061,7 @@
         "2026-12-12": 5889586,
         "2026-12-13": 7935737,
         "2026-12-14": 8053176,
-        "2026-12-15": 8988760
+        "2026-12-15": 9137028
       },
       "networth_history": {
         "2026-08-27": 312946599892,
@@ -19630,13 +19630,13 @@
       },
       "joined": "2026-08-26 13:44:16",
       "is_vip": true,
-      "last_online": "2026-12-15 13:06:27",
+      "last_online": "2026-12-15 17:17:02",
       "latest_networth": 632665635788,
       "latest_help": 5351,
       "latest_bounty": 804,
       "latest_prestige": 230175,
       "latest_hero_power": 241203,
-      "latest_event_score": 8988760,
+      "latest_event_score": 9137028,
       "best_lcog_score": 32547,
       "best_kc_score": 21540222,
       "best_di_score": 856443,
@@ -26742,7 +26742,7 @@
       },
       "joined": "2026-10-12 15:49:49",
       "is_vip": true,
-      "last_online": "2026-12-15 05:22:08",
+      "last_online": "2026-12-15 17:17:50",
       "latest_networth": 1521032977157,
       "latest_help": 12600,
       "latest_bounty": 20835,
