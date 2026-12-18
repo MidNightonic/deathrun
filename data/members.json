@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:00:03Z",
+  "generated_at": "2026-12-18T23:00:03Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -14604,7 +14604,7 @@
         "2026-12-15": 9277798,
         "2026-12-16": 9338578,
         "2026-12-17": 9338578,
-        "2026-12-18": 592148
+        "2026-12-18": 606283
       },
       "networth_history": {
         "2026-08-24": 434447318761,
@@ -15203,13 +15203,13 @@
       },
       "joined": "2026-06-10 21:24:28",
       "is_vip": true,
-      "last_online": "2026-12-18 21:44:36",
+      "last_online": "2026-12-18 22:33:50",
       "latest_networth": 637161068626,
       "latest_help": 9111,
       "latest_bounty": 5614,
       "latest_prestige": 222455,
       "latest_hero_power": 1246421,
-      "latest_event_score": 592148,
+      "latest_event_score": 606283,
       "best_lcog_score": 55195,
       "best_kc_score": 13565270,
       "best_di_score": 2384897,
@@ -16100,7 +16100,7 @@
         "2026-12-15": 2899176,
         "2026-12-16": 2972934,
         "2026-12-17": 2972934,
-        "2026-12-18": 0
+        "2026-12-18": 113991
       },
       "networth_history": {
         "2026-08-24": 468043838606,
@@ -16699,13 +16699,13 @@
       },
       "joined": "2025-08-05 16:03:06",
       "is_vip": true,
-      "last_online": "2026-12-18 11:59:22",
+      "last_online": "2026-12-18 21:49:10",
       "latest_networth": 669519699484,
       "latest_help": 8648,
       "latest_bounty": 6129,
       "latest_prestige": 226495,
       "latest_hero_power": 415505,
-      "latest_event_score": 0,
+      "latest_event_score": 113991,
       "best_lcog_score": 32037,
       "best_kc_score": 14407814,
       "best_di_score": 1148694,
@@ -22652,7 +22652,7 @@
         "2026-12-15": 5059894,
         "2026-12-16": 5091040,
         "2026-12-17": 5091040,
-        "2026-12-18": 0
+        "2026-12-18": 208183
       },
       "networth_history": {
         "2026-09-15": 2468617150293,
@@ -23141,13 +23141,13 @@
       },
       "joined": "2026-09-15 11:24:36",
       "is_vip": true,
-      "last_online": "2026-12-18 19:53:29",
+      "last_online": "2026-12-18 22:34:36",
       "latest_networth": 3307732387064,
       "latest_help": 17458,
       "latest_bounty": 13404,
       "latest_prestige": 284275,
       "latest_hero_power": 271644,
-      "latest_event_score": 0,
+      "latest_event_score": 208183,
       "best_lcog_score": 66855,
       "best_kc_score": 16513931,
       "best_di_score": 1090280,
@@ -25572,7 +25572,7 @@
         "2026-12-15": 4999276,
         "2026-12-16": 4999276,
         "2026-12-17": 4999276,
-        "2026-12-18": 37194
+        "2026-12-18": 77455
       },
       "networth_history": {
         "2026-10-13": 1557106947991,
@@ -26404,13 +26404,13 @@
       },
       "joined": "2026-10-12 14:53:15",
       "is_vip": true,
-      "last_online": "2026-12-18 21:18:25",
+      "last_online": "2026-12-18 22:44:08",
       "latest_networth": 1803571128867,
       "latest_help": 10829,
       "latest_bounty": 27596,
       "latest_prestige": 215290,
       "latest_hero_power": 238037,
-      "latest_event_score": 37194,
+      "latest_event_score": 77455,
       "best_lcog_score": 42324,
       "best_kc_score": 9445245,
       "best_di_score": 733396
@@ -29994,7 +29994,7 @@
         "2026-12-15": 4921169,
         "2026-12-16": 4952302,
         "2026-12-17": 4952302,
-        "2026-12-18": 195261
+        "2026-12-18": 204695
       },
       "networth_history": {
         "2026-11-26": 933364766592,
@@ -30298,13 +30298,13 @@
       },
       "joined": "2026-11-25 18:10:14",
       "is_vip": true,
-      "last_online": "2026-12-18 21:44:59",
+      "last_online": "2026-12-18 22:47:56",
       "latest_networth": 972361364493,
       "latest_help": 14069,
       "latest_bounty": 10388,
       "latest_prestige": 206835,
       "latest_hero_power": 278257,
-      "latest_event_score": 195261,
+      "latest_event_score": 204695,
       "best_lcog_score": 49262,
       "best_kc_score": 8867859,
       "best_di_score": 1017922
