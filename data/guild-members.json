@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:00:02Z",
+  "generated_at": "2026-12-19T19:00:03Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,7 +8,7 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-12-19",
-      "fetched_at": "2026-12-19T18:00:00.810965Z",
+      "fetched_at": "2026-12-19T19:00:00.887446Z",
       "level": 205,
       "population": 19,
       "capacity": 20,
@@ -80,12 +80,12 @@
           "name": "Roman#50873"
         },
         {
-          "id": "63df43a91d77c912f405c3a4",
-          "name": "Aquaman#5e9d7a8b"
-        },
-        {
           "id": "675b7171f41bcc7e4e58b636",
           "name": "jodieǃ#68953"
+        },
+        {
+          "id": "63df43a91d77c912f405c3a4",
+          "name": "Aquaman#5e9d7a8b"
         },
         {
           "id": "5d53cdb7f61cdb1228f6a24f",
