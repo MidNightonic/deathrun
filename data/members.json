@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:00:02Z",
+  "generated_at": "2026-12-20T14:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -6155,7 +6155,7 @@
       },
       "joined": "2024-10-01 14:35:05",
       "is_vip": true,
-      "last_online": "2026-12-20 04:39:02",
+      "last_online": "2026-12-20 13:26:01",
       "latest_networth": 3921284775174,
       "latest_help": 16568,
       "latest_bounty": 30929,
@@ -7679,7 +7679,7 @@
       },
       "joined": "2023-12-12 09:32:36",
       "is_vip": true,
-      "last_online": "2026-12-19 18:49:53",
+      "last_online": "2026-12-20 13:19:39",
       "latest_networth": 1587586253995,
       "latest_help": 8836,
       "latest_bounty": 11291,
@@ -15415,7 +15415,7 @@
       },
       "joined": "2026-06-10 21:24:28",
       "is_vip": true,
-      "last_online": "2026-12-20 12:45:55",
+      "last_online": "2026-12-20 13:35:29",
       "latest_networth": 647907624688,
       "latest_help": 9120,
       "latest_bounty": 5660,
@@ -18463,7 +18463,7 @@
       },
       "joined": "2025-11-09 17:41:26",
       "is_vip": true,
-      "last_online": "2026-12-20 10:37:04",
+      "last_online": "2026-12-20 13:44:13",
       "latest_networth": 334181629031,
       "latest_help": 4037,
       "latest_bounty": 5773,
@@ -27958,7 +27958,7 @@
         "2026-12-17": 4055010,
         "2026-12-18": 202398,
         "2026-12-19": 404796,
-        "2026-12-20": 406023
+        "2026-12-20": 499613
       },
       "networth_history": {
         "2026-10-18": 200293958890,
@@ -28754,13 +28754,13 @@
       },
       "joined": "2026-10-17 22:15:13",
       "is_vip": true,
-      "last_online": "2026-12-20 11:15:56",
+      "last_online": "2026-12-20 13:00:58",
       "latest_networth": 289835204036,
       "latest_help": 4128,
       "latest_bounty": 1553,
       "latest_prestige": 166190,
       "latest_hero_power": 377973,
-      "latest_event_score": 406023,
+      "latest_event_score": 499613,
       "best_lcog_score": 30286,
       "best_kc_score": 10296969,
       "best_di_score": 857625
