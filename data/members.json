@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:00:04Z",
+  "generated_at": "2026-12-20T12:00:02Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -15415,7 +15415,7 @@
       },
       "joined": "2026-06-10 21:24:28",
       "is_vip": true,
-      "last_online": "2026-12-20 10:09:23",
+      "last_online": "2026-12-20 11:21:44",
       "latest_networth": 645706862272,
       "latest_help": 9117,
       "latest_bounty": 5643,
@@ -17854,7 +17854,7 @@
         "2026-12-17": 3721098,
         "2026-12-18": 428874,
         "2026-12-19": 749255,
-        "2026-12-20": 749255
+        "2026-12-20": 868955
       },
       "networth_history": {
         "2026-08-24": 237997394556,
@@ -18469,7 +18469,7 @@
       "latest_bounty": 5773,
       "latest_prestige": 248140,
       "latest_hero_power": 777571,
-      "latest_event_score": 749255,
+      "latest_event_score": 868955,
       "best_lcog_score": 35364,
       "best_kc_score": 12197401,
       "best_di_score": 1977933,
@@ -28754,7 +28754,7 @@
       },
       "joined": "2026-10-17 22:15:13",
       "is_vip": true,
-      "last_online": "2026-12-20 09:51:53",
+      "last_online": "2026-12-20 11:15:56",
       "latest_networth": 289835204036,
       "latest_help": 4128,
       "latest_bounty": 1553,
