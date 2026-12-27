@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:00:02Z",
+  "generated_at": "2026-12-27T18:00:02Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,7 +8,7 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-12-27",
-      "fetched_at": "2026-12-27T17:00:00.568758Z",
+      "fetched_at": "2026-12-27T18:00:00.431329Z",
       "level": 205,
       "population": 20,
       "capacity": 20,
