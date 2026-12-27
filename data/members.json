@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T19:00:02Z",
+  "generated_at": "2026-12-27T20:00:03Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -390,7 +390,7 @@
         "2026-12-24": 830382,
         "2026-12-25": 0,
         "2026-12-26": 12615,
-        "2026-12-27": 22903
+        "2026-12-27": 24550
       },
       "networth_history": {
         "2026-08-24": 1325465100292,
@@ -1034,13 +1034,13 @@
       },
       "joined": "2026-01-11 09:36:25",
       "is_vip": true,
-      "last_online": "2026-12-27 18:19:10",
+      "last_online": "2026-12-27 19:45:28",
       "latest_networth": 1794787482000,
       "latest_help": 15181,
       "latest_bounty": 7074,
       "latest_prestige": 271110,
       "latest_hero_power": 542341,
-      "latest_event_score": 22903,
+      "latest_event_score": 24550,
       "best_lcog_score": 81525,
       "best_kc_score": 85607259,
       "best_di_score": 2429947,
@@ -10727,7 +10727,7 @@
         "2026-12-24": 878275,
         "2026-12-25": 0,
         "2026-12-26": 0,
-        "2026-12-27": 13941
+        "2026-12-27": 14209
       },
       "networth_history": {
         "2026-08-24": 1678526726826,
@@ -11377,7 +11377,7 @@
       "latest_bounty": 12093,
       "latest_prestige": 143095,
       "latest_hero_power": 628652,
-      "latest_event_score": 13941,
+      "latest_event_score": 14209,
       "best_lcog_score": 61471,
       "best_kc_score": 21461585,
       "best_di_score": 2146758,
@@ -15513,7 +15513,7 @@
         "2026-12-24": 2333769,
         "2026-12-25": 7481,
         "2026-12-26": 21631,
-        "2026-12-27": 27651
+        "2026-12-27": 28596
       },
       "networth_history": {
         "2026-08-24": 434447318761,
@@ -16157,13 +16157,13 @@
       },
       "joined": "2026-06-10 21:24:28",
       "is_vip": true,
-      "last_online": "2026-12-27 18:54:45",
+      "last_online": "2026-12-27 19:49:42",
       "latest_networth": 672777677310,
       "latest_help": 9158,
       "latest_bounty": 5705,
       "latest_prestige": 222065,
       "latest_hero_power": 1247705,
-      "latest_event_score": 27651,
+      "latest_event_score": 28596,
       "best_lcog_score": 55195,
       "best_kc_score": 13565270,
       "best_di_score": 2384897,
@@ -21406,7 +21406,7 @@
       },
       "joined": "2026-08-26 13:44:16",
       "is_vip": true,
-      "last_online": "2026-12-27 16:09:57",
+      "last_online": "2026-12-27 19:23:34",
       "latest_networth": 658936928852,
       "latest_help": 5391,
       "latest_bounty": 804,
@@ -28362,7 +28362,7 @@
         "2026-12-24": 700160,
         "2026-12-25": 5419,
         "2026-12-26": 15578,
-        "2026-12-27": 19757
+        "2026-12-27": 21301
       },
       "networth_history": {
         "2026-10-13": 1336155280384,
@@ -29302,13 +29302,13 @@
       },
       "joined": "2026-10-12 15:49:49",
       "is_vip": true,
-      "last_online": "2026-12-27 03:11:30",
+      "last_online": "2026-12-27 19:37:01",
       "latest_networth": 1546200865243,
       "latest_help": 12670,
       "latest_bounty": 20928,
       "latest_prestige": 218945,
       "latest_hero_power": 565225,
-      "latest_event_score": 19757,
+      "latest_event_score": 21301,
       "best_lcog_score": 68598,
       "best_kc_score": 22459455,
       "best_di_score": 44486395
@@ -32177,7 +32177,7 @@
         "2026-12-24": 611876,
         "2026-12-25": 5297,
         "2026-12-26": 20074,
-        "2026-12-27": 27373
+        "2026-12-27": 27417
       },
       "networth_history": {
         "2026-11-26": 933364766592,
@@ -32589,13 +32589,13 @@
       },
       "joined": "2026-11-25 18:10:14",
       "is_vip": true,
-      "last_online": "2026-12-27 18:42:35",
+      "last_online": "2026-12-27 19:42:05",
       "latest_networth": 990068149746,
       "latest_help": 14111,
       "latest_bounty": 10427,
       "latest_prestige": 206835,
       "latest_hero_power": 278257,
-      "latest_event_score": 27373,
+      "latest_event_score": 27417,
       "best_lcog_score": 49262,
       "best_kc_score": 8867859,
       "best_di_score": 1017922
