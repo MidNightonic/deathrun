@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:00:02Z",
+  "generated_at": "2026-12-28T22:00:03Z",
   "dates": [
     "2026-08-24",
     "2026-08-25",
@@ -5906,7 +5906,7 @@
         "2026-12-25": 7215,
         "2026-12-26": 28868,
         "2026-12-27": 30621,
-        "2026-12-28": 34230
+        "2026-12-28": 34523
       },
       "networth_history": {
         "2026-08-24": 3033925426744,
@@ -6561,7 +6561,7 @@
       "latest_bounty": 31219,
       "latest_prestige": 224030,
       "latest_hero_power": 776700,
-      "latest_event_score": 34230,
+      "latest_event_score": 34523,
       "best_lcog_score": 43252,
       "best_kc_score": 27487059,
       "best_di_score": 2213247,
@@ -9178,7 +9178,7 @@
         "2026-12-25": 0,
         "2026-12-26": 0,
         "2026-12-27": 18,
-        "2026-12-28": 16602
+        "2026-12-28": 18690
       },
       "networth_history": {
         "2026-08-24": 793642385265,
@@ -9827,13 +9827,13 @@
       },
       "joined": "2026-01-22 16:12:56",
       "is_vip": true,
-      "last_online": "2026-12-28 20:09:26",
+      "last_online": "2026-12-28 21:27:49",
       "latest_networth": 847270418667,
       "latest_help": 10870,
       "latest_bounty": 4935,
       "latest_prestige": 181185,
       "latest_hero_power": 334331,
-      "latest_event_score": 16602,
+      "latest_event_score": 18690,
       "best_lcog_score": 30903,
       "best_kc_score": 8737564,
       "best_di_score": 750550,
@@ -11463,7 +11463,7 @@
       },
       "joined": "2024-01-12 21:57:25",
       "is_vip": true,
-      "last_online": "2026-12-28 20:14:10",
+      "last_online": "2026-12-28 21:25:47",
       "latest_networth": 2565817430414,
       "latest_help": 10504,
       "latest_bounty": 12146,
@@ -16263,7 +16263,7 @@
       },
       "joined": "2026-06-10 21:24:28",
       "is_vip": true,
-      "last_online": "2026-12-28 20:30:51",
+      "last_online": "2026-12-28 20:44:45",
       "latest_networth": 680001772613,
       "latest_help": 9166,
       "latest_bounty": 5725,
