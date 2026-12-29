@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:00:01Z",
+  "generated_at": "2026-12-29T13:00:02Z",
   "guilds": {
     "deathrun": {
       "slug": "deathrun",
@@ -8,7 +8,7 @@
       "guild_id": "",
       "guild_url": "https://www.titansdb.com/",
       "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T12:00:00.237421Z",
+      "fetched_at": "2026-12-29T13:00:01.153388Z",
       "level": 205,
       "population": 20,
       "capacity": 20,
@@ -84,12 +84,12 @@
           "name": "jodieǃ#68953"
         },
         {
-          "id": "5ef0070c6956c215e57eddc6",
-          "name": "Gilmore#98941"
-        },
-        {
           "id": "63df43a91d77c912f405c3a4",
           "name": "Aquaman#5e9d7a8b"
+        },
+        {
+          "id": "5ef0070c6956c215e57eddc6",
+          "name": "Gilmore#98941"
         },
         {
           "id": "5d53cdb7f61cdb1228f6a24f",
